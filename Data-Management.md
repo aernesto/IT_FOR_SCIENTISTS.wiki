@@ -10,5 +10,8 @@ As scientists, our data often undergoes many iterations. An example are the data
 
 Note that mixing the two types of labels at the level of the file name is not ideal because the speed of iteration varies across levels. That is, I might produce three datasets in a single hour but only really care about one of them. In this scenario, it would make sense to only tag with a human-readable label the important dataset. [This repository](https://github.com/TheGoldLab/SingleCP_DotsReversal_Task/tags) offers an example of such scheme, where each dataset has a timestamp as its file name, but only important ones are tagged in git.
  
+## Write a data dictionary
+Whatever format you choose to store your data in, don't overlook the step of writing out your [data dictionary](https://www.usgs.gov/products/data-and-tools/data-management/data-dictionaries). In a nutshell, take the time to write a minimal description of your data that would allow another person to access and interpret it. For tabular data, explain the meaning of each _column_ and _row_, and list the value _type_, _range_ and _unit_ of each field. 
+
 ## Certify data
 It is ideal to store, together with each dataset, its [checksum](https://en.wikipedia.org/wiki/Checksum), in order to guarantee its authenticity. The HDF5 file format offers [built-in checksum](http://docs.h5py.org/en/stable/high/dataset.html?highlight=fletcher32#fletcher32-filter) capabilities.  
