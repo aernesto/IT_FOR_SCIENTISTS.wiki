@@ -1,0 +1,2 @@
+# Resources
+* An [awesome presentation](https://nbviewer.jupyter.org/format/slides/github/tliu526/code-workflow-lab-teaching/blob/master/code_workflow.ipynb#/) from [Tony Liu](https://tliu526.github.io/) on the topic
