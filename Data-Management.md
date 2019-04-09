@@ -15,3 +15,7 @@ Whatever format you choose to store your data in, don't overlook the step of wri
 
 ## Certify data
 It is ideal to store, together with each dataset, its [checksum](https://en.wikipedia.org/wiki/Checksum), in order to guarantee its authenticity. The HDF5 file format offers [built-in checksum](http://docs.h5py.org/en/stable/high/dataset.html?highlight=fletcher32#fletcher32-filter) capabilities.  
+
+# Resources
+- [`git-lfs`](https://git-lfs.github.com/)
+- [`Pachyderm`](https://pachyderm.io/)
